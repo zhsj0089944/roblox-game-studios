@@ -379,7 +379,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 - **Issues**: [GitHub Issues](https://github.com/zhsj0089944/roblox-game-studios/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/zhsj0089944/roblox-game-studios/discussions)
 - **X (Twitter)**: [@FaucetCgei](https://x.com/FaucetCgei)
-- **Email**: zhsj0089@gmail.com
 
 ---
 
@@ -588,7 +587,6 @@ AI 是顾问，用户是决策者。
 - **Issues**: [GitHub Issues](https://github.com/zhsj0089944/roblox-game-studios/issues)
 - **讨论**: [GitHub Discussions](https://github.com/zhsj0089944/roblox-game-studios/discussions)
 - **X (Twitter)**: [@FaucetCgei](https://x.com/FaucetCgei)
-- **邮箱**: zhsj0089@gmail.com
 
 ---
 
